@@ -1,0 +1,6 @@
+namespace: example-operator-system
+namePrefix: example-operator-
+resources:
+  - ../crd
+  - ../rbac
+  - ../manager

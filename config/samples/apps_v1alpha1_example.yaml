@@ -1,0 +1,7 @@
+apiVersion: apps.example.com/v1alpha1
+kind: Example
+metadata:
+  name: example-sample
+spec:
+  replicas: 2
+  image: nginx:1.27
